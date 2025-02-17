@@ -64,14 +64,14 @@ _Table 3: Measurements on a circuit with an LED connected through a transistor_
 | R2 (_Ib_) | 0.006 = 6mA | 0 | 
 
 _Table 4: Controlling LED current using a transistor_
-| Test Point | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
 |-|-|-|-|
 |T2|4.424|3.8|2.1|2|
 |T3 (_Vce_)| 2.56|1.93|0.15|0.05|
 |T5 (_Vbe_)| 0.558|0.57|0.6|0.6|
 |T6| 0.566|0.59|0.66|0.937|
 |-|-|-|
-| Component | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Bright LED) |
+| Component | Voltage across (Dim LED) | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Bright LED) |
 | R1 |0.58|1.2|2.9|3|
 | LED1 |1.864|1.87|1.95|1.95|
 | R2 | 0.002|0.02|0.06|0.337|
@@ -82,19 +82,19 @@ _Table 4: Controlling LED current using a transistor_
 | Gain (_Ic_/_Ib_) | 225|28.91|16.26|3|
 
 _Table 5: Controlling motor current and speed using a transistor_
-| Test Point | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+| Test Point | Voltage (Slow Motor) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast motor) | 
 |-|-|-|-|
 |T2|4.85|4.81|4.8|4.8|
 |T3 (_Vce_)|2.89|0.85|0.46|0.114|
 |T5 (_Vbe_)|0.651|0.661|0.67|0.7|
 |T6|0.835|0.9|0.95|1.5|
 |-|-|-|-|
-| Component | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Bright LED) |
+| Component | Voltage across (Slow motor) | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Fast Motor) |
 | R1 | | | | 
 | LED1 | | | | 
 | R2 | | | | 
 |-|-|-|-|
-| | Current through (Dim LED) | Current through (Midpoint 1) | Current through (Midpoint 2) | Current through (Bright LED) | 
+| | Current through (Slow motor) | Current through (Midpoint 1) | Current through (Midpoint 2) | Current through (Fast motor) | 
 | LED1 (_Ic_) | 0.03mA|1.2mA|13mA|18mA|
 | R2 (_Ib_) |0.09mA|0.08mA|0.05mA|0.15mA| 
 | Gain (_Ic_/_Ib_) |0.333|15 |260 |120| 
