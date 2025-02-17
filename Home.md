@@ -23,6 +23,14 @@ First, the resistor values were measured and verified to match their labels. Thi
 
 The next circuit, 
 ## Results
+
+_Table 1: Real values of the resistors_
+| Resistor (nominal value) | Actual value (ohms) |
+|--------------------------|---------------------|
+|            270           |         268.2       |
+|            1k            |         0.984       |
+|            2.2           |         2.3         |
+
 ## Discussion
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
 The current through the LED is the same in both circuits. The current calculated is ______ with the switch on, and ______ with the switch off in circuit 1. Circuit 2 had measured values of _______ and _______, respectively. 
