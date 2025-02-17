@@ -31,6 +31,12 @@ _Table 1: Real values of the resistors_
 |            1k            |         0.984       |
 |            2.2           |         2.3         |
 
+_Table 2: Measurements in a Circuit with an LED directly connected to a switch_
+| Test Point | Voltage (Switch on) | Voltage (Switch off) | 
+|------------|---------------------|----------------------|
+|     T2     |         1.87        |           5          |
+|    T3   |         0.012 | 3.68| 
+
 ## Discussion
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
 The current through the LED is the same in both circuits. The current calculated is ______ with the switch on, and ______ with the switch off in circuit 1. Circuit 2 had measured values of _______ and _______, respectively. 
