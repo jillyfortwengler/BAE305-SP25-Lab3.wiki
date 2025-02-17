@@ -45,6 +45,24 @@ _Table 2: Measurements in a Circuit with an LED directly connected to a switch_
 | | Current through (Switch on) | Current through (Switch off) | 
 | LED1 | 11.5 | 0 | 
 
+_Table 3: Measurements on a circuit with an LED connected through a transistor_
+| Test Point | Voltage (Switch on) | Voltage (Switch off) | 
+|------------|---------------------|----------------------|
+|T2|1.9|5.01|
+|T3 (_Vce_)| 0.03 | 3.69| 
+|T5 (_Vbe_)|0.71|0.007|
+|T6| 5 | 0.007| 
+|-|-|-|
+| Component | Voltage across (Switch on) | Voltage across (Switch off) |
+| R1 | 3.1 | 0 |
+| LED1 | 1.86 | 0.35 |
+| R2 | 4.3 | 0 |
+| S1 | 4.3 | 0 |
+|-|-|-|
+| | Current through (Switch on) | Current through (Switch off) | 
+| LED1 (_Ic_) | 0.013 = 13mA | 0.001 | 
+| R2 (_Ib_) | 0.006 = 6mA | 0 | 
+
 ## Discussion
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
 The current through the LED is the same in both circuits. The current calculated is ______ with the switch on, and ______ with the switch off in circuit 1. Circuit 2 had measured values of _______ and _______, respectively. 
