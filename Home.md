@@ -5,6 +5,7 @@ Jillian Fortwengler and Lauren Kargas
 2/17/2025
 ## Introduction
 This lab is about understanding diodes and transistors. To utilize the simplicity of the bipolar junction transistor (BJT) they are used as a switch/current control in the lab. To understand how the BJT works it will put in different operating modes while controlling the current through an LED and a motor. 
+
 ## Methods
 ### Instruments and Components
 * A Digital Multimeter
@@ -23,4 +24,11 @@ First, the resistor values were measured and verified to match their labels. Thi
 The next circuit, 
 ## Results
 ## Discussion
+Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
+The current through the LED is the same in both circuits. The current calculated is ______ with the switch on, and ______ with the switch off in circuit 1. Circuit 2 had measured values of _______ and _______, respectively. 
+
+Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+______
+
 ## Conclusion
+In this lab, we were shown how to utilize two new circuit components: the transistor and the potentiometer. A transistor is typically used to both amplify and/or switch electrical signals. Practical know-how of transistors is necessary due to their utilization in the field of engineering. A potentiometer was also included in this lab's curriculum. Typically, potentiometers enable voltage manipulation. Both components were utilized in this lab in two major parts. In part 1, our first circuit consisted of an LED and a switch in series, and we built a second circuit including an LED, a switch, and a transistor. Our observations for part 1 indicated that regardless of the transistor's presence, the switch had the same effect on the LED. In part 2 of the lab we constructed a circuit including an LED, a transistor, and the potentiometer. Using the circuit we constructed, we measured voltage when the LED was at its dimmest and brightest, then observed voltage drops for two midpoints. The _Ic_ produced by a transistor in a real-world situation fluctuates with _Vce_, making gain constant, but one would not expect gain to be constant in an ideal transistor. Overall, this lab gave us successful real-world experience with transistors and potentiometers. 
