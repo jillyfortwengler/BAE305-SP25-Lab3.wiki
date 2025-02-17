@@ -81,12 +81,30 @@ _Table 4: Controlling LED current using a transistor_
 | R2 (_Ib_) |0.01mA|0.37mA|0.67mA|3.37mA|
 | Gain (_Ic_/_Ib_) | 225|28.91|16.26|3|
 
+_Table 5: Controlling motor current and speed using a transistor_
+| Test Point | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
+|-|-|-|-|
+|T2|4.85|4.81|4.8|4.8|
+|T3 (_Vce_)|2.89|0.85|0.46|0.114|
+|T5 (_Vbe_)|0.651|0.661|0.67|0.7|
+|T6|0.835|0.9|0.95|1.5|
+|-|-|-|
+| Component | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Bright LED) |
+| R1 | | | | 
+| LED1 | | | | 
+| R2 | | | | 
+|-|-|-|-|
+| | Current through (Dim LED) | Current through (Midpoint 1) | Current through (Midpoint 2) | Current through (Bright LED) | 
+| LED1 (_Ic_) | 0.03mA|1.2mA|13mA|18mA|
+| R2 (_Ib_) |0.09mA|0.08mA|0.05mA|0.15mA| 
+| Gain (_Ic_/_Ib_) | | | |
+Note: We did not have time to finish the "Voltage across" component of table 5. 
+
 
 
 ## Discussion
 ### Part 1
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
-***
 The current through the LED is the same in both circuits. The current calculated is 11.5mA with the switch on, and 0mA with the switch off in circuit 1. Circuit 2 had measured values of 13 and 0mA, respectively. The values between circuit 1 and 2 when the switch is on were extremely close to one another. 
 
 Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
