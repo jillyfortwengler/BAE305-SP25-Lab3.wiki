@@ -65,17 +65,17 @@ _Table 3: Measurements on a circuit with an LED connected through a transistor_
 
 _Table 4: Controlling LED current using a transistor_
 | Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
-|-|-|-|-|
+|-|-|-|-|-|
 |T2|4.424|3.8|2.1|2|
 |T3 (_Vce_)| 2.56|1.93|0.15|0.05|
 |T5 (_Vbe_)| 0.558|0.57|0.6|0.6|
 |T6| 0.566|0.59|0.66|0.937|
-|-|-|-|
+|-|-|-|-|-|
 | Component | Voltage across (Dim LED) | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Bright LED) |
 | R1 |0.58|1.2|2.9|3|
 | LED1 |1.864|1.87|1.95|1.95|
 | R2 | 0.002|0.02|0.06|0.337|
-|-|-|-|-|
+|-|-|-|-|-|
 | | Current through (Dim LED) | Current through (Midpoint 1) | Current through (Midpoint 2) | Current through (Bright LED) | 
 | LED1 (_Ic_) |  2.25mA|10.7mA|10.9mA|11.1mA|
 | R2 (_Ib_) |0.01mA|0.37mA|0.67mA|3.37mA|
