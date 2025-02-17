@@ -88,7 +88,7 @@ _Table 5: Controlling motor current and speed using a transistor_
 |T3 (_Vce_)|2.89|0.85|0.46|0.114|
 |T5 (_Vbe_)|0.651|0.661|0.67|0.7|
 |T6|0.835|0.9|0.95|1.5|
-|-|-|-|
+|-|-|-|-|
 | Component | Voltage across (Midpoint 1) | Voltage across (Midpoint 2) | Voltage across (Bright LED) |
 | R1 | | | | 
 | LED1 | | | | 
@@ -97,8 +97,7 @@ _Table 5: Controlling motor current and speed using a transistor_
 | | Current through (Dim LED) | Current through (Midpoint 1) | Current through (Midpoint 2) | Current through (Bright LED) | 
 | LED1 (_Ic_) | 0.03mA|1.2mA|13mA|18mA|
 | R2 (_Ib_) |0.09mA|0.08mA|0.05mA|0.15mA| 
-| Gain (_Ic_/_Ib_) | | | |
-Note: We did not have time to finish the "Voltage across" component of table 5. 
+| Gain (_Ic_/_Ib_) |0.333|15 |260 |120| 
 
 
 
