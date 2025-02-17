@@ -36,6 +36,14 @@ _Table 2: Measurements in a Circuit with an LED directly connected to a switch_
 |------------|---------------------|----------------------|
 |     T2     |         1.87        |           5          |
 |    T3   |         0.012 | 3.68| 
+|-|-|-|
+| Component | Voltage across (Switch on) | Voltage across (Switch off) |
+| R1 | 2.76 | 0 |
+| LED1 | 1.85 | 0.37 |
+| S1 | 0.008 | 0 |
+|-|-|-|
+| | Current through (Switch on) | Current through (Switch off) | 
+| LED1 | 11.5 | 0 | 
 
 ## Discussion
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
