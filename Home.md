@@ -63,11 +63,21 @@ _Table 3: Measurements on a circuit with an LED connected through a transistor_
 | LED1 (_Ic_) | 0.013 = 13mA | 0.001 | 
 | R2 (_Ib_) | 0.006 = 6mA | 0 | 
 
+
+
 ## Discussion
+#Part 1
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
-The current through the LED is the same in both circuits. The current calculated is ______ with the switch on, and ______ with the switch off in circuit 1. Circuit 2 had measured values of _______ and _______, respectively. 
+The current through the LED is the same in both circuits. The current calculated is 11.5mA with the switch on, and 0mA with the switch off in circuit 1. Circuit 2 had measured values of 13 and 0mA, respectively. The values between circuit 1 and 2 when the switch is on were extremely close to one another. 
 
 Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+
+#Part 2
+Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
+
+Discussion Question 2: How much current is going through the motor in the Fast
+setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+
 ______
 
 ## Conclusion
