@@ -16,6 +16,11 @@ This lab is about understanding diodes and transistors. To utilize the simplicit
 * A NTE 125 diode
 * A 1kΩ trimmer potentiometer
 * A TIP31C transistor
+
+### Part 1 - LED Driving Circuits
+First, the resistor values were measured and verified to match their labels. This was recorded in Table 1. Next, the circuit displayed in Figure 3 was built as shown in FIGURE*****. The voltages were tested and recorded at each test point and put into Table 2. During this procedure ensure the voltages are measured with respect to ground (T4). Currents were calculated by using Ohm's Law. 
+
+The next circuit, 
 ## Results
 ## Discussion
 ## Conclusion
