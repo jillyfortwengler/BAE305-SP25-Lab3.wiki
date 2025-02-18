@@ -57,7 +57,7 @@ Finally, create a table and a grab showing the motor's current, the resistor's c
 ## Results
 ### Circuits
 
-Lauren's laptop was malfunctioning and not uploading images properly, so there are images of the circuits we built in lab attached on her submission. So sorry for the inconvenience, but we felt that including these images gave the student a more all-encompassing perspective of the lab. 
+Lauren's laptop was malfunctioning and not uploading images properly, so there are images of the circuits we built in lab available if needed. I couldn't figure out how to attach them with the submission, but I believe it may just be a problem with her Mac uploading the link properly. So sorry for the inconvenience!
 
 ### Tables
 
