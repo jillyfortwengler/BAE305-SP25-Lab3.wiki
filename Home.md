@@ -19,7 +19,7 @@ This lab is about understanding diodes and transistors. To utilize the simplicit
 * A TIP31C transistor
 
 ### Part 1 - LED Driving Circuits
-First, the resistor values need to be measured and verified to match the color labels with the Digital Multimeter (DMM). This is recorded in Table 1. Next, a circuit needs to be made to resemble the schematic in Figure 3. Test and record the voltage at each test point (T1, T2, etc.) and put into Table 2. During this procedure ensure the voltages are measured with respect to ground at test point 7. When testing, T1 should equate to the input voltage, 5 Volts. For each test point, the voltage needs to be measured when the switch is on and also when the switch is off. Currents were calculated by using Ohm's Law and all recorded into Table 2.
+First, the resistor values need to be measured and verified to match the color labels with the Digital Multimeter (DMM). This is recorded in Table 1. Next, a circuit needs to be made to resemble the schematic in Figure 3. Test and record the voltage at each test point (T1, T2, etc.) and put into Table 2. During this procedure ensure the voltages are measured with respect to ground at test point 4. When testing, T1 should equate to the input voltage, 5 Volts. For each test point, the voltage needs to be measured when the switch is on and also when the switch is off. Currents were calculated by using Ohm's Law and all recorded into Table 2.
 
 ![image](https://github.com/user-attachments/assets/84166951-ab22-4fd0-b38e-9cfbbb24886b)
 
