@@ -57,9 +57,7 @@ Finally, create a table and a grab showing the motor's current, the resistor's c
 ## Results
 ### Circuits
 
-![IMG_1848](https://github.com/user-attachments/assets/d8be8b2b-a878-412b-83b9-398192c21c76)
-
-
+Lauren's laptop was malfunctioning and not uploading images properly, so there are images of the circuits we built in lab attached on her submission. So sorry for the inconvenience, but we felt that including these images gave the student a more all-encompassing perspective of the lab. 
 
 ### Tables
 
