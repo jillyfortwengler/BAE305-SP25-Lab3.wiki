@@ -55,6 +55,15 @@ First, build a circuit following the Figure 6 schematic. Measure all voltages at
 Finally, create a table and a grab showing the motor's current, the resistor's current, and the gain (motor current divided by resistor current). Graph this table for the various input voltages.
 
 ## Results
+### Circuits
+_Circuit 1_
+![IMG_1848](https://github.com/user-attachments/assets/600b43de-2c57-4a3b-b7a6-ac3b95c4e888)
+_Circuit 2_
+![IMG_1851](https://github.com/user-attachments/assets/54d1883b-8994-49ce-a22b-312a03d52ba8)
+_Circuit 3_
+![IMG_1852](https://github.com/user-attachments/assets/d4789885-be2f-4acd-8b6a-7e162d8f863a)
+
+### Tables
 
 _Table 1: Real values of the resistors_
 | Resistor (nominal value) | Actual value (ohms) |
@@ -76,10 +85,6 @@ _Table 2: Circuit 1: Measurements in a Circuit with an LED directly connected to
 |-|-|-|
 | | Current through (Switch on) | Current through (Switch off) | 
 | LED1 | 11.5 | 0 | 
-_Circuit 1_
-![IMG_1848](https://github.com/user-attachments/assets/600b43de-2c57-4a3b-b7a6-ac3b95c4e888)
-
-
 
 _Table 3: Circuit 2: Measurements on a circuit with an LED connected through a transistor_
 | Test Point | Voltage (Switch on) | Voltage (Switch off) | 
@@ -98,9 +103,6 @@ _Table 3: Circuit 2: Measurements on a circuit with an LED connected through a t
 | | Current through (Switch on) | Current through (Switch off) | 
 | LED1 (_Ic_) | 0.013 = 13mA | 0.001 | 
 | R2 (_Ib_) | 0.006 = 6mA | 0 | 
-_Circuit 2_
-![IMG_1851](https://github.com/user-attachments/assets/54d1883b-8994-49ce-a22b-312a03d52ba8)
-
 
 _Table 4: Circuit 3: Controlling LED current using a transistor_
 | Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
@@ -119,9 +121,6 @@ _Table 4: Circuit 3: Controlling LED current using a transistor_
 | LED1 (_Ic_) |  2.25mA|10.7mA|10.9mA|11.1mA|
 | R2 (_Ib_) |0.01mA|0.37mA|0.67mA|3.37mA|
 | Gain (_Ic_/_Ib_) | 225|28.91|16.26|3|
-_Circuit 3_
-![IMG_1852](https://github.com/user-attachments/assets/d4789885-be2f-4acd-8b6a-7e162d8f863a)
-
 
 _Table 5: Circuit 4: Controlling motor current and speed using a transistor_
 | Test Point | Voltage (Slow Motor) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast motor) | 
