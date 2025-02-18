@@ -146,6 +146,8 @@ When the fine control in the power supply was used to ensure the transistor is i
 
 ![image](https://github.com/user-attachments/assets/5266b6cf-a9fd-4aef-a907-930cc8d2473e)
 
+![image](https://github.com/user-attachments/assets/73b1f115-4662-4991-bece-c1cf901252ce)
+
 ![image](https://github.com/user-attachments/assets/1c7e6039-0204-431f-85c1-1e2f213ef896)
 
 
