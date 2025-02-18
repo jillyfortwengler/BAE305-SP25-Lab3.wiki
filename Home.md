@@ -123,15 +123,22 @@ _Table 5: Circuit 4: Controlling motor current and speed using a transistor_
 ## Discussion
 ### Part 1
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
+
 The current through the LED is the same in both circuits. The current calculated is 11.5mA with the switch on, and 0mA with the switch off in circuit 1. Circuit 2 had measured values of 13 and 0mA, respectively. The values between circuit 1 and 2 when the switch is on were extremely close to one another. 
 
 Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
+We measured VCE in first circuit with an LED directly connected to a switch. This value was recorded to be 0.012V when the switch is on and 3.68V when the switch is off. 0.012V is 1% of the value in the datasheet. I think this transistor is operating in the saturation region because the measured value is much lower than when the switch is off. The transistor is controlling the current and the switch turns it "on" and "off". 
+
 ### Part 2
 Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
 
+VCE when the motor is in the fast setting is 0.114V. This value is larger than the 0.012V measured in the initial circuit. Both voltages are in the saturated region of the transistors because they are fractions of their initial value. 
+
 Discussion Question 2: How much current is going through the motor in the Fast
 setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+
+There are 18mA going through the motor in the Fast setting. The current the LED circuit used was 13mA. These values are very close and show the current flowing through when the transistor is in the saturated region. The current is constant in the saturated region. The transistor switch would still be required to control the motor since the motor draws more current than the LED. 
 
 ______
 
