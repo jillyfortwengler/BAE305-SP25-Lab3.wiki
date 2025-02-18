@@ -25,12 +25,13 @@ First, the resistor values need to be measured and verified to match the color l
 
 ![image](https://github.com/user-attachments/assets/8ac1fa40-2ff9-4c1e-b0a7-145004ea5da1)
 
+![image](https://github.com/user-attachments/assets/bf0e78f6-86d3-4528-9fc4-9775076ba5a5)
 
 The next circuit circuit built is shown in Figure 4 schematic. Test point 7 is connected to the 5VDC output and values were recorded in Table 2. Voltage can be measured with the Digital Multimeter(DMM) positive terminal on the test point and the negative terminal on ground, test point 4. The voltages need to be measured while the switch is on and while the switch is off to make note of differences. The current must then be calculated using Ohm's Law. Test points 5 and 7 should be 5 Volts. 
 
 ![image](https://github.com/user-attachments/assets/c33b39fb-fbeb-4162-8f1b-897b6e854621)
 
-![image](https://github.com/user-attachments/assets/bf0e78f6-86d3-4528-9fc4-9775076ba5a5)
+
 
 
 The next circuit was built following the Figure 5 schematic. Following the same procedures as the previous circuits, you will measure the voltage at each test point four times: Dim LED, Midpoint 1, Midpoint 2, and Bright LED. To do this, test the brightness of the LED by changing the resistance in the potentiometer so the range of the LED is known. Record the found values in Table 4. 
