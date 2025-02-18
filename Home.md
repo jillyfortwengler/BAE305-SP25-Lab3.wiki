@@ -12,16 +12,36 @@ This lab is about understanding diodes and transistors. To utilize the simplicit
 * A DC Power supply
 * Resistors: 2.2Ω, 270Ω, 1kΩ
 * An LED (any type)
-* A sliding switch (from the Sparkfun inventor’s kit)
-* An electric motor (from the Sparkfun inventor's kit)
+* A sliding switch (we used a wire that modeled the switch)
+* An electric motor
 * A NTE 125 diode
 * A 1kΩ trimmer potentiometer
 * A TIP31C transistor
 
 ### Part 1 - LED Driving Circuits
-First, the resistor values were measured and verified to match their labels. This was recorded in Table 1. Next, the circuit displayed in Figure 3 was built as shown in FIGURE*****. The voltages were tested and recorded at each test point and put into Table 2. During this procedure ensure the voltages are measured with respect to ground (T4). Currents were calculated by using Ohm's Law. 
+First, the resistor values need to be measured and verified to match the color labels with the Digital Multimeter (DMM). This is recorded in Table 1. Next, a circuit needs to be made to resemble the schematic in Figure 3. Test and record the voltage at each test point and put into Table 2. During this procedure ensure the voltages are measured with respect to ground at test point 7. When testing, T1 should equate to the input voltage, 5 Volts. For each test point, the voltage needs to be measured when the switch is on and also when the switch is off. Currents were calculated by using Ohm's Law and all recorded into Table 2.
 
-The next circuit, 
+![image](https://github.com/user-attachments/assets/84166951-ab22-4fd0-b38e-9cfbbb24886b)
+
+![image](https://github.com/user-attachments/assets/8ac1fa40-2ff9-4c1e-b0a7-145004ea5da1)
+
+
+The next circuit circuit built is shown in Figure 4 schematic. Test point 7 is connected to the 5VDC output and values were recorded in Table 2. Voltage can be measured with the Digital Multimeter(DMM) positive terminal on the test point and the negative terminal on ground, test point 4. The voltages need to be measured while the switch is on and while the switch is off to make note of differences. The current must then be calculated using Ohm's Law. Test points 5 and 7 should be 5 Volts. 
+
+![image](https://github.com/user-attachments/assets/c33b39fb-fbeb-4162-8f1b-897b6e854621)
+
+![image](https://github.com/user-attachments/assets/bf0e78f6-86d3-4528-9fc4-9775076ba5a5)
+
+
+The next circuit was built following the Figure 5 schematic. Following the same procedures as the previous circuits, you will measure the voltage at each test point four times: Dim LED, Midpoint 1, Midpoint 2, and Bright LED. To do this, test the brightness of the LED by changing the resistance in the potentiometer so the range of the LED is known. Record the found values in Table 4. 
+
+![image](https://github.com/user-attachments/assets/2e5ba85d-5933-41bd-8b37-86fb5bb26789)
+
+### Part 2 - Motor Driving Circuit
+
+First, build a circuit following the Figure 6 schematic. Measure all voltages at each test point four times. Once for slow motor, midpoint 1, midpoint 2, and fast motor. You can test the range of the potentiometer at different resistances before determining the midpoints. The speed of the motor is related to the current, increased current speeds the motor up. The voltages and currents are recorded in Table 5. 
+
+Finally, create a table and a grab showing the motor's current, the resistor's current, and the gain (motor current divided by resistor current). Graph this table for the various input voltages.
 ## Results
 
 _Table 1: Real values of the resistors_
