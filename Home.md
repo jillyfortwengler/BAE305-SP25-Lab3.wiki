@@ -31,7 +31,7 @@ _Table 1: Real values of the resistors_
 |            1k            |         0.984       |
 |            2.2           |         2.3         |
 
-_Table 2: Measurements in a Circuit with an LED directly connected to a switch_
+_Table 2: Circuit 1: Measurements in a Circuit with an LED directly connected to a switch_
 | Test Point | Voltage (Switch on) | Voltage (Switch off) | 
 |------------|---------------------|----------------------|
 |     T2     |         1.87        |           5          |
@@ -45,7 +45,7 @@ _Table 2: Measurements in a Circuit with an LED directly connected to a switch_
 | | Current through (Switch on) | Current through (Switch off) | 
 | LED1 | 11.5 | 0 | 
 
-_Table 3: Measurements on a circuit with an LED connected through a transistor_
+_Table 3: Circuit 2: Measurements on a circuit with an LED connected through a transistor_
 | Test Point | Voltage (Switch on) | Voltage (Switch off) | 
 |------------|---------------------|----------------------|
 |T2|1.9|5.01|
@@ -63,7 +63,7 @@ _Table 3: Measurements on a circuit with an LED connected through a transistor_
 | LED1 (_Ic_) | 0.013 = 13mA | 0.001 | 
 | R2 (_Ib_) | 0.006 = 6mA | 0 | 
 
-_Table 4: Controlling LED current using a transistor_
+_Table 4: Circuit 3: Controlling LED current using a transistor_
 | Test Point | Voltage (Dim LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Bright LED) |
 |-|-|-|-|-|
 |T2|4.424|3.8|2.1|2|
@@ -81,7 +81,7 @@ _Table 4: Controlling LED current using a transistor_
 | R2 (_Ib_) |0.01mA|0.37mA|0.67mA|3.37mA|
 | Gain (_Ic_/_Ib_) | 225|28.91|16.26|3|
 
-_Table 5: Controlling motor current and speed using a transistor_
+_Table 5: Circuit 4: Controlling motor current and speed using a transistor_
 | Test Point | Voltage (Slow Motor) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Fast motor) | 
 |-|-|-|-|-|
 |T2|4.85|4.81|4.8|4.8|
@@ -98,7 +98,6 @@ _Table 5: Controlling motor current and speed using a transistor_
 | LED1 (_Ic_) | 0.03mA|1.2mA|13mA|18mA|
 | R2 (_Ib_) |0.09mA|0.08mA|0.05mA|0.15mA| 
 | Gain (_Ic_/_Ib_) |0.333|15 |260 |120| 
-
 
 
 ## Discussion
