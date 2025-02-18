@@ -27,16 +27,20 @@ First, the resistor values need to be measured and verified to match the color l
 
 ![image](https://github.com/user-attachments/assets/bf0e78f6-86d3-4528-9fc4-9775076ba5a5)
 
-The next circuit circuit built is shown in Figure 4 schematic. Test point 7 is connected to the 5VDC output and values were recorded in Table 2. Voltage can be measured with the Digital Multimeter(DMM) positive terminal on the test point and the negative terminal on ground, test point 4. The voltages need to be measured while the switch is on and while the switch is off to make note of differences. The current must then be calculated using Ohm's Law. Test points 5 and 7 should be 5 Volts. 
+The next circuit circuit built is shown in Figure 4 schematic. Test point 7 is connected to the 5VDC output and values were recorded in Table 3. Voltage can be measured with the Digital Multimeter(DMM) positive terminal on the test point and the negative terminal on ground, test point 4. The voltages need to be measured while the switch is on and while the switch is off to make note of differences. The current must then be calculated using Ohm's Law. Test points 5 and 7 should be 5 Volts. 
 
 ![image](https://github.com/user-attachments/assets/c33b39fb-fbeb-4162-8f1b-897b6e854621)
 
+![image](https://github.com/user-attachments/assets/d23d0a48-b279-460b-951e-b0de70e9039f)
 
 
 
-The next circuit was built following the Figure 5 schematic. Following the same procedures as the previous circuits, you will measure the voltage at each test point four times: Dim LED, Midpoint 1, Midpoint 2, and Bright LED. To do this, test the brightness of the LED by changing the resistance in the potentiometer so the range of the LED is known. Record the found values in Table 4. 
+The next circuit was built following the Figure 5 schematic. Following the same procedures as the previous circuits, you will measure the voltage at each test point four times: Dim LED, Midpoint 1, Midpoint 2, and Bright LED. To do this, test the brightness of the LED by changing the resistance in the potentiometer so the range of the LED is known. Record voltage when the LED is barely visible as the dim LED mark and its full brightness at bright LED mark. Record the found values in Table 4. 
 
 ![image](https://github.com/user-attachments/assets/2e5ba85d-5933-41bd-8b37-86fb5bb26789)
+
+![image](https://github.com/user-attachments/assets/450bf795-68ea-41ec-91ad-e67c09c1c3d4)
+
 
 ### Part 2 - Motor Driving Circuit
 
@@ -130,6 +134,8 @@ The current through the LED is the same in both circuits. The current calculated
 Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
 We measured VCE in first circuit with an LED directly connected to a switch. This value was recorded to be 0.012V when the switch is on and 3.68V when the switch is off. 0.012V is 1% of the value in the datasheet. I think this transistor is operating in the saturation region because the measured value is much lower than when the switch is off. The transistor is controlling the current and the switch turns it "on" and "off". 
+
+When the fine control in the power supply was used to ensure the transistor is in the saturated region the current remained constant. 
 
 ### Part 2
 Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
