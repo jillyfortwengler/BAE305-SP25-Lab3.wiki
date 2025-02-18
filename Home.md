@@ -41,12 +41,19 @@ The next circuit was built following the Figure 5 schematic. Following the same 
 
 ![image](https://github.com/user-attachments/assets/450bf795-68ea-41ec-91ad-e67c09c1c3d4)
 
+Finally, create a table and a grab showing the IB, IC, and VCE at various input voltages. Graph this table for the various input voltages.
+
 
 ### Part 2 - Motor Driving Circuit
 
 First, build a circuit following the Figure 6 schematic. Measure all voltages at each test point four times. Once for slow motor, midpoint 1, midpoint 2, and fast motor. You can test the range of the potentiometer at different resistances before determining the midpoints. The speed of the motor is related to the current, increased current speeds the motor up. The voltages and currents are recorded in Table 5. 
 
+![image](https://github.com/user-attachments/assets/4f448dc3-a10a-457a-9dcf-0aa2e1ef21f2)
+
+![image](https://github.com/user-attachments/assets/0fb173d5-dfda-4b11-9254-e91579d4e025)
+
 Finally, create a table and a grab showing the motor's current, the resistor's current, and the gain (motor current divided by resistor current). Graph this table for the various input voltages.
+
 ## Results
 
 _Table 1: Real values of the resistors_
