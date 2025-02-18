@@ -146,6 +146,8 @@ When the fine control in the power supply was used to ensure the transistor is i
 
 ![image](https://github.com/user-attachments/assets/5266b6cf-a9fd-4aef-a907-930cc8d2473e)
 
+![image](https://github.com/user-attachments/assets/1c7e6039-0204-431f-85c1-1e2f213ef896)
+
 
 ### Part 2
 Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
