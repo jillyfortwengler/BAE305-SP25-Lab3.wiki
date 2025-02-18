@@ -156,6 +156,8 @@ There are 18mA going through the motor in the Fast setting. The current the LED 
 
 ![image](https://github.com/user-attachments/assets/7138fa6d-cca4-48d2-9e28-dac6c94fa81a)
 
+![image](https://github.com/user-attachments/assets/ee946b9a-f9f5-46af-a957-47683348ca1c)
+
 
 ______
 
