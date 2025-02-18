@@ -57,6 +57,8 @@ Finally, create a table and a grab showing the motor's current, the resistor's c
 ## Results
 ### Circuits
 
+![Circuit 1](![IMG_1848](https://github.com/user-attachments/assets/600b43de-2c57-4a3b-b7a6-ac3b95c4e888) _Circuit 2_ ![IMG_1851](https://github.com/user-attachments/assets/54d1883b-8994-49ce-a22b-312a03d52ba8) _Circuit 3_ ![IMG_1852](https://github.com/user-attachments/assets/d4789885-be2f-4acd-8b6a-7e162d8f863a))
+
 ![IMG_1848](https://github.com/user-attachments/assets/600b43de-2c57-4a3b-b7a6-ac3b95c4e888)
 
 
