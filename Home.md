@@ -154,6 +154,9 @@ setting? How does this compare to the current that the LED circuit used? If the 
 
 There are 18mA going through the motor in the Fast setting. The current the LED circuit used was 13mA. These values are very close and show the current flowing through when the transistor is in the saturated region. The current is constant in the saturated region. The transistor switch would still be required to control the motor since the motor draws more current than the LED. 
 
+![image](https://github.com/user-attachments/assets/7138fa6d-cca4-48d2-9e28-dac6c94fa81a)
+
+
 ______
 
 ## Conclusion
