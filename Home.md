@@ -144,6 +144,9 @@ We measured VCE in first circuit with an LED directly connected to a switch. Thi
 
 When the fine control in the power supply was used to ensure the transistor is in the saturated region the current remained constant. 
 
+![image](https://github.com/user-attachments/assets/5266b6cf-a9fd-4aef-a907-930cc8d2473e)
+
+
 ### Part 2
 Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
 
@@ -157,6 +160,9 @@ There are 18mA going through the motor in the Fast setting. The current the LED 
 ![image](https://github.com/user-attachments/assets/7138fa6d-cca4-48d2-9e28-dac6c94fa81a)
 
 ![image](https://github.com/user-attachments/assets/ee946b9a-f9f5-46af-a957-47683348ca1c)
+
+![image](https://github.com/user-attachments/assets/1efff82b-fe87-475d-a97b-cf9c45937194)
+
 
 
 ______
