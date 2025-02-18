@@ -144,10 +144,13 @@ We measured VCE in first circuit with an LED directly connected to a switch. Thi
 
 When the fine control in the power supply was used to ensure the transistor is in the saturated region the current remained constant. 
 
+This graph shows the input voltage compared to the voltage of the transistor at the collector. 
 ![image](https://github.com/user-attachments/assets/5266b6cf-a9fd-4aef-a907-930cc8d2473e)
 
+This graph shows the input voltage compared to the current through the LED.
 ![image](https://github.com/user-attachments/assets/73b1f115-4662-4991-bece-c1cf901252ce)
 
+This graph shows the input voltage compared to the gain for the figure 6 circuit. 
 ![image](https://github.com/user-attachments/assets/1c7e6039-0204-431f-85c1-1e2f213ef896)
 
 
@@ -161,10 +164,13 @@ setting? How does this compare to the current that the LED circuit used? If the 
 
 There are 18mA going through the motor in the Fast setting. The current the LED circuit used was 13mA. These values are very close and show the current flowing through when the transistor is in the saturated region. The current is constant in the saturated region. The transistor switch would still be required to control the motor since the motor draws more current than the LED. 
 
+This graph shows the voltage at T6 compared to the voltage going into the collector of the transistor.
 ![image](https://github.com/user-attachments/assets/7138fa6d-cca4-48d2-9e28-dac6c94fa81a)
 
+This graph shows the voltage at T6 compared to the current through the motor.
 ![image](https://github.com/user-attachments/assets/ee946b9a-f9f5-46af-a957-47683348ca1c)
 
+This graph shows the voltage at T6 compared to the gain.
 ![image](https://github.com/user-attachments/assets/1efff82b-fe87-475d-a97b-cf9c45937194)
 
 
